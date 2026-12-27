@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+  <title id="title">A die showing three on top, one on the left and two on the right</title>
+  <path fill="#eaf0fd" d="M23 293 203 212 390 296 210 377Z"/>
+  <g stroke="#162b58" stroke-width="7" stroke-linejoin="round">
+    <path fill="#4e81ee" d="M200 34 350 109V277L200 352 50 277V109Z"/>
+    <path fill="#dbe7ff" d="M50 109 200 184V352L50 277Z"/>
+    <path fill="white" d="M50 109 200 34 350 109 200 184Z"/>
+  </g>
+  <g fill="#d32f4e" transform="matrix(1 -.5 1 .5 50 109)">
+    <circle cx="36" cy="36" r="16"/>
+    <circle cx="75" cy="75" r="16"/>
+    <circle cx="114" cy="114" r="16"/>
+  </g>
+  <circle fill="#162b58" transform="matrix(1 .5 0 1.12 50 109)" cx="75" cy="75" r="19"/>
+  <g fill="white" transform="matrix(1 -.5 0 1.12 200 184)">
+    <circle cx="38" cy="112" r="17"/>
+    <circle cx="112" cy="38" r="17"/>
+  </g>
+</svg>
