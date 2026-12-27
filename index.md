@@ -5,9 +5,13 @@ description: Here is info on my teaching.
 ...
 
 
-## NYU
+## NYU Shanghai
 
 - [AI Thinking (J-Term 2027)](./ExperienceStudio2027/)
+- AI Thinking (Fall 2026)
+
+## NYU
+
 - [Numerical Analysis (Fall 2024)](./na_f2024)
 - [Graduate Linear Algebra I (Spring 2024)](./la_s2024)
 - [Numerical Analysis (Fall 2023)](./na_f2023)
